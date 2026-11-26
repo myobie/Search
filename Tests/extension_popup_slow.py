@@ -31,7 +31,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import split_view as sv  # noqa: E402
 
 sv.use("extension-popup-slow")
-BUNDLE = "com.officecommun.search.popupslow"
+BUNDLE = "com.myobie.search.popupslow"
 work = Path(tempfile.mkdtemp(prefix="search-popupslow-"))
 
 POPUP = """<!doctype html><html><head><title>p</title><style>body{margin:0}</style></head>

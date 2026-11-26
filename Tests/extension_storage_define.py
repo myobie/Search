@@ -33,7 +33,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import split_view as sv  # noqa: E402
 
 sv.use("extension-storage-define")
-BUNDLE = "com.officecommun.search.storagedefine"
+BUNDLE = "com.myobie.search.storagedefine"
 work = Path(tempfile.mkdtemp(prefix="search-storagedefine-"))
 
 # What both scripts run in the page, as Fabric's capture.js does, then a
