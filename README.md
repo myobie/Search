@@ -1,5 +1,10 @@
 # Search
 
+> [!NOTE]
+> **This is a personal fork I'm just playing with.** I'm experimenting with [Search](https://github.com/driceroland/Search) by [Office Commun](https://officecommun.com) to learn how it works and try out changes. It isn't a release, isn't supported, and isn't affiliated with Office Commun. For the real browser, go to [searchbrowser.app](https://searchbrowser.app) or [driceroland/Search](https://github.com/driceroland/Search).
+>
+> What's different on the `myobie` branch: the bundle ID is `com.myobie.search`, it's signed with my own Developer ID, and its data lives in `~/Library/Application Support/Search (myobie)/`, so it never touches an installed copy of Search. Everything else is upstream.
+
 A small, fast, quiet web browser for the Mac, by [Office Commun](https://officecommun.com).
 
 ![Search, with its tabs down the left and a page taking the rest of the window](.github/screenshot.png)
