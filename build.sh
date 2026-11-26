@@ -48,6 +48,11 @@
 # under the version line in Settings.
 set -euo pipefail
 
+# Always Xcode's Swift, whatever is first on PATH: a swiftly (or other)
+# toolchain there can be older than the SDK Xcode ships, and then fails on
+# flags the SDK passes it.
+swift() { xcrun swift "$@"; }
+
 cd "$(dirname "$0")"
 CONFIG="${1:-release}"
 STEP="${2:-app}"
